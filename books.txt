@@ -1,0 +1,1 @@
+{"book_id": "BOO1", "title": "Pride and Prejudice", "author": "Jane Austen", "available_copies": 1813, "borrow_count": 0}
