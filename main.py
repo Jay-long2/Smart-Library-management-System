@@ -2,7 +2,7 @@
 main.py
 
 Menu-driven program for Smart Library Management System.
-Fulfils assignment menu (1-7) and exposes extra features (8-10).
+Fulfils assignment menu (1-7) 
 """
 from library import Library
 from book import Book
