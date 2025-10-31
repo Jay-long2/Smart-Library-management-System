@@ -13,7 +13,6 @@ def main():
 
     MENU = """
 ===== SMART LIBRARY MANAGEMENT SYSTEM =====
-
 1. Add New Book
 2. Add New Member
 3. Display All Books
